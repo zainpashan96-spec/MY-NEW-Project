@@ -1,0 +1,38 @@
+.card_container {
+  width: 100%;
+  background-color: #fff;
+  position: relative;
+  padding: 50px;
+}
+.card_info_section h2 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  padding-bottom: 24px;
+}
+.card_section_img {
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+}
+.card_info_section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.card_section_img img {
+  width: 50%;
+}
+
+
+@media (max-width : 768px) {
+  .card_section_img img {
+    width: 100%;
+  }
+  .card_info_section h2 {
+    font-size: 2rem;
+    font-weight: 600;
+  }
+  .card_info_section h2 {
+    text-align: left;
+  }
+}

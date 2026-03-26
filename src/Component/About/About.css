@@ -1,0 +1,95 @@
+.about-container {
+  width: 100%;
+  background-color: #fff;
+  padding: 50px;
+}
+.about-container-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.about-container-header p {
+  width: 60%;
+  font-size: 1.2rem;
+  text-align: center;
+  line-height: 24px;
+}
+.about-container-header h1 {
+  padding-top: 30px;
+  color: #EDBA04;
+  font-size: 5rem;
+  font-weight: 700;
+}
+.about-container-header
+img {
+  width: 100%;
+}
+.team-info {
+  display: flex;
+}
+.team-member-info img {
+  width: 100%;
+}
+.team-member-info p {
+  line-height: 28px;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+.values-main-container {
+  display: flex;
+  align-items: center;
+}
+.value-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 45px;
+}
+.value-item p {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  line-height: 28px;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+.value-para {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.team-member-info .member-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+.values-main-container img {
+  width: 50%;
+}
+.info-container-header {
+  line-height: 38px;
+}
+.info-container-header h2 {
+  font-size: 4rem;
+  font-weight: 700;
+  padding-top: 68px;
+  padding-bottom: 28px;
+}
+
+@media (max-width : 768px) {
+  .values-main-container {
+    display: flex;
+    flex-direction: column;
+  }
+  .values-main-container img {
+    width: 100%;
+  }
+  .value-item {
+    display: flex;
+    flex-direction: column;
+  }
+  .value-item p {
+    text-align: center;
+  }
+}

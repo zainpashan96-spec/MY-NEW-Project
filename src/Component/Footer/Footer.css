@@ -1,0 +1,48 @@
+.footer-header-container {
+  display: flex;
+  align-items: center;
+  padding: 24px;
+  gap: 24px;
+}
+.footer-info-container p {
+  font-size: 18px;
+}
+.footer-info {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 24px;
+  padding: 24px;
+}
+.footer-info i {
+  font-size: 1.2rem;
+  color: rgb(5, 0, 255);
+}
+.footer-info img {
+  width: 36px;
+}
+.footer-para {
+  font-size: 1rem;
+}
+.footer-contact-info {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+}
+
+@media (max-width : 768px) {
+  .footer-info {
+    display: flex;
+    flex-direction: column;
+  }
+  .footer-info-container {
+    display: flex;
+    flex-direction: column;
+    padding: 12px 0px;
+  }
+  .footer-contact-info {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  }
+}

@@ -1,4 +1,4 @@
-.header {
+/* .header {
   width: 100%;
   display: flex;
   justify-content: space-between;
@@ -17,6 +17,7 @@
   color: rgb(5, 0, 255);
   font-size: 1.2rem;
   font-weight: 500;
+  cursor: pointer;
 }
 .main-header-container {
   display: flex;
@@ -92,4 +93,4 @@
   .nav-list, .contact-box {
     display: none;
   }
-}
+} */

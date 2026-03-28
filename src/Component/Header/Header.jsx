@@ -12,7 +12,7 @@ const Header = ({ setPage }) => {
       {
         menu === true && <div className="menu-container">
           <div className='menu-header'>
-            <i>Icon here</i>
+            <svg></svg>
             <h3 className='main-header'>CYBIL TECH</h3>
           </div>
           <ul className='menu-list'>

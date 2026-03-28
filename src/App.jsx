@@ -7,8 +7,7 @@ import Portfolio from './Component/Portfolio/Portfolio.jsx';
 import Footer from './Component/Footer/Footer.jsx';
 import Blog from './Component/Blog/Blog.jsx';
 import Contact from './Component/Contact/Contact.jsx';
-// import Home_first from '../Home_first/Home_first';
-// import Home_second from '../Home_second/Home_second';
+import Navbar from './Component/Navbar/Navbar.jsx';
 import { useState } from 'react';
 
 function App() {
@@ -16,7 +15,8 @@ function App() {
   let [subPage, setSubPage] = useState('Home');
   return (
     <>
-      <Header setPage={setPage} />
+      {/* <Header setPage={setPage} /> */}
+      <Navbar />
 
       {page === 'Home' && <Home />}
       {page === 'About' && <About />}

@@ -1,0 +1,62 @@
+.nav {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+  font-family: Poppins,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;
+  background-color: #8b3232;
+  padding: 16px 24px;
+  box-sizing: border-box;
+}
+.nav-logo-btn {
+  width: fit-content;
+  white-space: nowrap;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.nav-logo-text {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #000000;
+}
+.nav-logo-svg {
+  width: 100px;
+  height: auto;
+  flex-shrink: 0;
+}
+.nav-list {
+  display: flex;
+  list-style-type: none;
+}
+.nav-item {
+  color: #0500FF;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.nav-link {
+  text-decoration: none;
+}
+.nav-contact-container {
+  display: flex;
+  cursor: pointer;
+}
+.nav-contact-number {
+  color: #0500FF;
+}
+.nav-contact-container:hover {
+  background-color: #0500FF;
+  color: white;
+}
